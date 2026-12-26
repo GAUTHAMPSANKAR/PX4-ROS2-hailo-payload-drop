@@ -35,9 +35,16 @@ The stack is split into two decoupled ROS 2 Jazzy nodes (`hades_lander`):
 ### 1. Real-World Outdoor Prototype Test
 Early field validation of the vision-guided alignment and descent loop on custom quadcopter hardware (using precision landing on a ground marker as a proxy before switching to payload-drop altitude hold).
 
-<!-- Drag and drop your WhatsApp .mp4 directly into the GitHub README editor to auto-embed it here -->
+<p align="center">
+  <img src="docs/images/Field_Test.gif" alt="Outdoor flight landing test" width="800">
+</p>
 
-### 2. Hardware-in-the-Loop (HIL) Test Bench
+### 2. Hardware Platform & Field Integration
+| Competition Airframe (RPi 5 + Hailo-8L + PX4) |
+| :---: | 
+| <img src="docs/images/drone_hardware.jpg" width="460"/> |
+
+### 3. Hardware-in-the-Loop (HIL) Test Bench
 PX4 v1.17 SITL + Gazebo Harmonic run on a laptop, bridged over LAN to the Raspberry Pi 5 running live Hailo-8L inference and autonomy.
 
 <p align="center">
@@ -46,7 +53,7 @@ PX4 v1.17 SITL + Gazebo Harmonic run on a laptop, bridged over LAN to the Raspbe
 
 > *Note: Field deployment at Aerothon 2025 faced hardware/environmental constraints; the full autonomy loop was validated across 50+ HIL flights.*
 
-### 3. State Machine & PX4 Mode Transitions
+### 4. State Machine & PX4 Mode Transitions
 | Terminal State Transitions | PX4 Flight Log (`AUTO.MISSION → LOITER → OFFBOARD → RETURN`) |
 | :---: | :---: |
 | <img src="docs/images/terminal.png" width="420"/> | <img src="docs/images/flight_log_modes.png" width="420"/> |
